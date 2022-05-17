@@ -12,7 +12,7 @@ Plataforma que permite planificar tus viajes de una manera fácil, personalizada
 > 1. [Home](https://github.com/my-trips/doc/wiki)
 > 2. [Diagrama de Arquitectura](https://github.com/my-trips/doc/wiki/Diagrama-de-Arquitectura)
 > 3. [Prueba de concepto](https://github.com/my-trips/doc/wiki/Prueba-de-Concepto)
-> 4. [Entrega 1]()
-> 5. [Entrega 2]()
-> 6. [Entrega 3]()
-> 7. [Entrega 4]()
+> 4. [Entrega 1]
+> 5. [Entrega 2]
+> 6. [Entrega 3]
+> 7. [Entrega 4]
