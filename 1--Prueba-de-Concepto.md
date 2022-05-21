@@ -1,9 +1,14 @@
 # Funcionalidades
+
 - Crear un trip.
-- Visualizar un trip.
+- Ver un trip.
 - Listar los trips creados.
 - Cambiar la cantidad de noches en cada destino.
-- Visualizar los destinos en un mapa.
-- Visualizar un trip en un calendario.
+- Ver la ruta en un mapa.
+- Ver un trip en un calendario.
+- Ver la TimeLine de un trip.
+
+---
 
 # Casos de uso
+
