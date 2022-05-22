@@ -13,7 +13,9 @@
 # Casos de uso
 ![Image text](https://github.com/my-trips/doc/blob/master/images/Diagrama-de-casos-de-uso.png)
 
-#Especificación de Casos de uso
+---
+
+# Especificación de Casos de uso
 
 Caso de uso: Crear viaje
 
