@@ -19,7 +19,7 @@ El sistema crea el viaje junto al itinerario de actividades de cada día, lo alm
 **Caso de uso: Configurar viaje**
 
 El usuario selecciona el viaje que quiere configurar.  
-El sistema le devuelve el viaje correspondiente.
+El sistema le devuelve el detalle del viaje (ruta, itinerario, mapa y calendario).
 
 - Cambiar Transporte
 
@@ -28,7 +28,7 @@ El sistema realiza el cambio, lo almacena y lo devuelve.
 
 - Cambiar Noches
 
-El usuario cambia la cantidad de noches en un destino de la ruta.  
+El usuario cambia la cantidad de noches de un destino.  
 El sistema realiza el cambio y lo devuelve.
 
 - Ver Itinerario 
