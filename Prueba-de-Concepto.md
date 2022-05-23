@@ -14,7 +14,7 @@
 **Caso de uso: Crear viaje**
 
 El usuario carga los destinos que quiere visitar junto a la fecha de inicio y fin de su viaje.  
-El sistema crea el viaje, carga el itinerario de actividades de cada día, almacena el viaje y lo devuelve.
+El sistema crea el viaje junto al itinerario de actividades de cada día, lo almacena y lo devuelve.
 
 **Caso de uso: Configurar viaje**
 
@@ -23,18 +23,18 @@ El sistema le devuelve el viaje correspondiente.
 
 - Cambiar Transporte
 
-El usuario cambia el tipo de transporte que va usar en uno de los tramos de la ruta.  
-El sistema almacena el cambio del viaje y lo devuelve.
+El usuario cambia el transporte que va usar en uno de los tramos de la ruta.  
+El sistema realiza el cambio, lo almacena y lo devuelve.
 
 - Cambiar Noches
 
 El usuario cambia la cantidad de noches en un destino de la ruta.  
-El sistema realiza el cambio del viaje y lo devuelve.
+El sistema realiza el cambio y lo devuelve.
 
 - Ver Itinerario 
 
 El usuario quiere ver el itinerario del viaje.  
-El sistema le devuelve el itinerario sugerido de cada día de su viaje.
+El sistema le devuelve el itinerario sugerido de cada día del viaje.
 
 - Ver Mapa
 
