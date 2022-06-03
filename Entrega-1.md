@@ -1,7 +1,7 @@
 # Funcionalidades
 
-- Configurar un usuario
-
+- Crear un usuario.
+-
 
 ---
 
