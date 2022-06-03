@@ -1,6 +1,5 @@
 # Funcionalidades
 
-- Crear un trip.
 - Configurar un trip.
 ---
 
@@ -11,15 +10,10 @@
 
 # Especificación de Casos de uso
 
-**Caso de uso: Crear viaje**
-
-El usuario carga los destinos que quiere visitar junto a la fecha de inicio y fin de su viaje.  
-El sistema crea el viaje junto al itinerario de actividades de cada día, lo almacena y lo devuelve.
-
 **Caso de uso: Configurar viaje**
 
-El usuario selecciona el viaje que quiere configurar.  
-El sistema le devuelve el detalle del viaje (ruta, itinerario, mapa y calendario).
+El usuario carga los destinos que quiere visitar junto a la fecha de inicio y fin de su viaje.  
+El sistema crea el viaje junto al itinerario de actividades de cada día, lo almacena y devuelve el detalle (ruta, itinerario, mapa y calendario) del viaje para ser configurado.
 
 - Cambiar Transporte
 
