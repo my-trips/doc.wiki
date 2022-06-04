@@ -18,22 +18,22 @@
 
 **Caso de uso: Registrar usuario**
 
-El usuario carga sus datos para poder registrarse en el sistema.
+El usuario carga sus datos para poder registrarse en el sistema.  
 El sistema valida los datos, crea el usuario, lo guarda y lo devuelve con permisos para configurar viajes.
 
 **Caso de uso: Ingresar usuario**
 
-El usuario carga sus datos para acceder al sistema.
+El usuario carga sus datos para acceder al sistema.  
 El sistema valida los datos y lo devuelve con sus permisos.
 
 **Caso de uso: Borrar Viaje**
 
-El usuario ingresa al sistema y elige el viaje que quiere eliminar.
+El usuario ingresa al sistema y elige el viaje que quiere eliminar.  
 El sistema valida que se pueda borrar el viaje, lo borra y le devuelve al usuario sus viajes sin ese viaje.
 
 - Cambiar Noches
 
-El usuario cambia la cantidad de noches de un destino.
+El usuario cambia la cantidad de noches de un destino.  
 El sistema realiza el cambio, lo guarda y lo devuelve.
 
 **Caso de uso: Modificar Transporte**
