@@ -48,5 +48,5 @@ El sistema realiza el cambio y actualiza el costo total del viaje, lo guarda y l
 
 **Caso de uso: CRUD Actividad**
 
-El usuario CRUD una actividad para un día de un destino del viaje.
+El usuario CRUD una actividad para un día de un destino del viaje.  
 El sistema realiza el cambio, lo CRUD y lo devuelve.
