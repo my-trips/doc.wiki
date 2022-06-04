@@ -28,23 +28,18 @@ El sistema valida los datos y lo devuelve con sus permisos.
 
 **Caso de uso: Borrar Viaje**
 
-El usuario ingresa al sistema y elige el viaje que quiere eliminar.  
+El usuario ingresa selecciona el viaje a eliminar.  
 El sistema valida que se pueda borrar el viaje, lo borra y le devuelve al usuario sus viajes sin ese viaje.
 
-- Cambiar Noches
+**Caso de uso: Persistir los cambios de noches
 
 El usuario cambia la cantidad de noches de un destino.  
 El sistema realiza el cambio, lo guarda y lo devuelve.
 
 **Caso de uso: Modificar Transporte**
 
-El usuario modifica las fechas de inicio y fin de un transporte entre destinos.
-El sistema realiza el cambio tanto en el transporte como en los destinos, los guarda y lo devuelve.
-
-- Costo  
-
-El usuario modifica el costo de un transporte entre destinos.  
-El sistema realiza el cambio y actualiza el costo total del viaje, lo guarda y lo devuelve.
+El usuario modifica el detalle del trasporte. El sistema realiza el cambio tanto en el transporte como en los destinos,
+ los guarda y lo devuelve.
 
 **Caso de uso: CRUD Actividad**
 
