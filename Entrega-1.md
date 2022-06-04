@@ -19,7 +19,7 @@
 **Caso de uso: Registrar usuario**
 
 El usuario carga sus datos para poder registrarse en el sistema.  
-El sistema valida los datos, crea el usuario, lo guarda y lo devuelve con permisos para configurar viajes.
+El sistema valida los datos, crea el usuario y lo guarda.
 
 **Caso de uso: Ingresar usuario**
 
