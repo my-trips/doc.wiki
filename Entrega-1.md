@@ -11,3 +11,15 @@
 ---
 
 # Especificación de Casos de uso
+
+- Caso de uso: Registrar usuario
+
+El usuario carga sus datos para poder registrarse en el sistema.
+El sistema valida los datos, crea el usuario, lo guarda y lo devuelve con persimos para configurar viajes.
+
+
+- Caso de uso: Ingresar usuario
+
+El usuario carga sus datos para acceder al sistema.
+El sistema valida los datos y lo devuelve con sus persimos.
+
