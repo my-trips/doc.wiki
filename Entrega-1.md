@@ -26,10 +26,10 @@ El sistema valida los datos, crea el usuario, lo guarda y lo devuelve con permis
 El usuario carga sus datos para acceder al sistema.
 El sistema valida los datos y lo devuelve con sus permisos.
 
-**Caso de uso: Eliminar Viaje**
+**Caso de uso: Borrar Viaje**
 
 El usuario ingresa al sistema y elige el viaje que quiere eliminar.
-El sistema valida que se pueda eliminar el viaje, lo elimina y le devuelve al usuario sus viajes sin ese viaje.
+El sistema valida que se pueda borrar el viaje, lo borra y le devuelve al usuario sus viajes sin ese viaje.
 
 **Caso de uso: Cambiar Noches**
 
@@ -48,5 +48,5 @@ El sistema realiza el cambio y actualiza el costo total del viaje, lo guarda y l
 
 **Caso de uso: CRUD Actividad**
 
-El usuario cambia la cantidad de noches de un destino.
-El sistema realiza el cambio, lo guarda y lo devuelve.
+El usuario CRUD una actividad para un día de un destino del viaje.
+El sistema realiza el cambio, lo CRUD y lo devuelve.
