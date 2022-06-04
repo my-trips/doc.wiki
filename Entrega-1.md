@@ -41,7 +41,8 @@ El sistema realiza el cambio, lo guarda y lo devuelve.
 El usuario modifica las fechas de inicio y fin de un transporte entre destinos.
 El sistema realiza el cambio tanto en el transporte como en los destinos, los guarda y lo devuelve.
 
-- Costo
+- Costo  
+
 El usuario modifica el costo de un transporte entre destinos.
 El sistema realiza el cambio y actualiza el costo total del viaje, lo guarda y lo devuelve.
 
