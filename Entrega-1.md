@@ -31,7 +31,7 @@ El sistema valida los datos y lo devuelve con sus permisos.
 El usuario ingresa al sistema y elige el viaje que quiere eliminar.
 El sistema valida que se pueda borrar el viaje, lo borra y le devuelve al usuario sus viajes sin ese viaje.
 
-**Caso de uso: Cambiar Noches**
+- Cambiar Noches
 
 El usuario cambia la cantidad de noches de un destino.
 El sistema realiza el cambio, lo guarda y lo devuelve.
