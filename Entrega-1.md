@@ -10,7 +10,7 @@
 ---
 
 # Casos de uso
-![Image text](https://github.com/my-trips/doc/blob/master/images/)
+![Image text](https://github.com/my-trips/doc/blob/master/images/Entrega-1-Diagrama-de-Casos-de-Uso.png)
 
 ---
 
