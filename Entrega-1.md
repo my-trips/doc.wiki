@@ -43,7 +43,7 @@ El sistema realiza el cambio tanto en el transporte como en los destinos, los gu
 
 - Costo  
 
-El usuario modifica el costo de un transporte entre destinos.
+El usuario modifica el costo de un transporte entre destinos.  
 El sistema realiza el cambio y actualiza el costo total del viaje, lo guarda y lo devuelve.
 
 **Caso de uso: CRUD Actividad**
