@@ -35,3 +35,13 @@ El sistema valida que se pueda eliminar el viaje, lo elimina y le devuelve al us
 
 El usuario cambia la cantidad de noches de un destino.
 El sistema realiza el cambio, lo guarda y lo devuelve.
+
+**Caso de uso: Modificar Transporte**
+
+El usuario cambia el tipo de transporte que quiere usar al inicio de un viaje.
+El sistema realiza el cambio, lo guarda y lo devuelve.
+
+**Caso de uso: CRUD Actividad**
+
+El usuario cambia la cantidad de noches de un destino.
+El sistema realiza el cambio, lo guarda y lo devuelve.
