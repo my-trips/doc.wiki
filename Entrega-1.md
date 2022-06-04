@@ -26,4 +26,8 @@ El sistema valida los datos, crea el usuario, lo guarda y lo devuelve con permis
 El usuario carga sus datos para acceder al sistema.
 El sistema valida los datos y lo devuelve con sus permisos.
 
+**Caso de uso: Eliminar Viaje**
+
+El usuario ingresa al sistema y elige el viaje que quiere eliminar.
+El sistema valida que se pueda eliminar el viaje, lo elimina y le devuelve al usuario sus viajes sin ese viaje.
 
