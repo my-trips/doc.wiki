@@ -1,8 +1,8 @@
 # Funcionalidades
 
-- Registrar un usuario
-- Ingresar un usuario
-- Eliminar un viaje
+- Registrar Usuario
+- Ingresar Usuario
+- Eliminar Viaje
 - Cambiar Noches
 - Modificar Transporte
 - CRUD Actividad.
