@@ -42,8 +42,13 @@ El sistema realiza la búsqueda y lo devuelve.
 
 - Agregar Colaborador
 
-El usuario carga el mail del colaborador para poder agregarlo al viaje.  
-El sistema realiza la búsqueda del usuario, lo agrega, lo guarda y lo devuelve.
+El usuario selecciona un viaje y carga el email del colaborador, para poder agregarlo al viaje.  
+El sistema realiza la búsqueda por email del colaborador, lo agrega, lo guarda y lo devuelve.
+
+- Como Ir de una Actividad a otra
+
+El usuario selecciona un día del viaje que tiene actividades, para poder ver como ir de una a otra.  
+El sistema toma las actividades involucradas, realiza la búsqueda de como ir y la devuelve en un mapa.
 
 ### Caso de uso: Copiar Trip
 
