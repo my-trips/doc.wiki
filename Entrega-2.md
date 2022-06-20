@@ -20,16 +20,20 @@ El sistema valida los datos, crea el usuario y lo guarda.
 
 ### Caso de uso: Configurar Trip
 
-- Borrar Viaje
+- Publicar Viaje
 
-
-El usuario ingresa selecciona el viaje a eliminar.  
-El sistema valida que se pueda borrar el viaje, lo borra y le devuelve al usuario sus viajes sin ese viaje.
-
-- Persistir los cambios de noches
-
-El usuario cambia la cantidad de noches de un destino.  
+El usuario selecciona el viaje a publicar.  
 El sistema realiza el cambio, lo guarda y lo devuelve.
+
+- CRUD Estadia 
+
+El usuario CRUD una estadia para un día de un destino del viaje.  
+El sistema realiza el cambio, lo CRUD y lo devuelve.
+
+- Ver itinerario de un día en Mapa.
+
+El usuario selecciona un dia del viaje, para poder ver el itinerario de ese dia en el mapa.  
+El sistema buscar el itinerario de un dia, , realiza el cambio, lo CRUD y lo devuelve.
 
 ### Caso de uso: Copiar Trip
 
