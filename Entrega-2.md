@@ -37,14 +37,14 @@ El sistema buscar el itinerario de ese día y lo devuelve.
 
 - Buscar Nombre de Aeropuerto
 
-El usuario selecciona un transporte entre los destinos del viaje, para poder buscar el aeropuerto de cada .  
+El usuario selecciona un transporte entre 2 destinos del viaje, para poder buscar los nombres de los aeropuertos.  
 El sistema realiza la búsqueda y lo devuelve.
 
 - Agregar Colaborador
 
-El usuario selecciona un viaje, carga el mail del colaborador, para poder agregarlo.
-  
-El sistema realiza la búsqueda y lo devuelve.
+El usuario carga el mail del colaborador para poder agregarlo al viaje.  
+El sistema realiza la búsqueda del usuario, lo agrega, lo guarda y lo devuelve.
+
 ### Caso de uso: Copiar Trip
 
 El usuario selecciona el viaje que quiere copiar.  
