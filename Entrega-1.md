@@ -24,7 +24,7 @@ El sistema valida los datos, crea el usuario y lo guarda.
 El usuario selecciona el viaje a eliminar de sus viajes.  
 El sistema valida que se pueda borrar el viaje, lo borra y devuelve sus viajes sin ese viaje.
 
-- Persistir los cambios de noches
+- Cambiar Noches de un Destino
 
 El usuario cambia la cantidad de noches de un destino.  
 El sistema realiza el cambio, lo guarda y lo devuelve.
