@@ -18,6 +18,16 @@
 El usuario carga sus datos para poder registrarse en el sistema.  
 El sistema valida los datos, crea el usuario y lo guarda.
 
+### Caso de uso: Copiar Trip
+
+El usuario selecciona el viaje que quiere copiar.  
+El sistema realiza la copia tanto de los destinos, como del itinerario, las estadías y las actividades del viaje, la guarda y la devuelve.
+
+### Caso de uso: Buscar Destino
+
+El usuario puede buscar un destino por su nombre.  
+El sistema realiza la búsqueda y lo devuelve.
+
 ### Caso de uso: Configurar Trip
 
 - Publicar Viaje
@@ -67,14 +77,3 @@ El sistema busca destinos extras para el viaje y lo devuelve.
 
 El usuario quiere ver información útil de los destinos de su viaje.  
 El sistema buscar la información de los destinos y la devuelve. 
-
-
-### Caso de uso: Copiar Trip
-
-El usuario selecciona el viaje que quiere copiar.  
-El sistema realiza la copia tanto de los destinos, como del itinerario, las estadías y las actividades del viaje, la guarda y la devuelve.
-
-### Caso de uso: Buscar Destino
-
-El usuario puede buscar un destino por su nombre.  
-El sistema realiza la búsqueda y lo devuelve.
