@@ -1,7 +1,6 @@
 # Funcionalidades
 
 - Registrar Usuario
-- Ingresar Usuario
 - Configurar Trip.
 
 ---
@@ -18,27 +17,24 @@
 El usuario carga sus datos para poder registrarse en el sistema.  
 El sistema valida los datos, crea el usuario y lo guarda.
 
-### Caso de uso: Ingresar usuario
+### Caso de uso: Configurar Trip
 
-El usuario carga sus datos para acceder al sistema.  
-El sistema valida los datos y lo devuelve con sus permisos.
+- Borrar Viaje
 
-### Caso de uso: Borrar Viaje
+El usuario selecciona el viaje a eliminar de sus viajes.  
+El sistema valida que se pueda borrar el viaje, lo borra y devuelve sus viajes sin ese viaje.
 
-El usuario ingresa selecciona el viaje a eliminar.  
-El sistema valida que se pueda borrar el viaje, lo borra y le devuelve al usuario sus viajes sin ese viaje.
-
-### Caso de uso: Persistir los cambios de noches
+- Persistir los cambios de noches
 
 El usuario cambia la cantidad de noches de un destino.  
 El sistema realiza el cambio, lo guarda y lo devuelve.
 
-### Caso de uso: Modificar Transporte
+- Modificar Transporte
 
-El usuario modifica el detalle del trasporte. El sistema realiza el cambio tanto en el transporte como en los destinos,
- los guarda y lo devuelve.
+El usuario modifica el detalle del trasporte.  
+El sistema realiza el cambio tanto en el transporte como en los destinos,los guarda y lo devuelve.
 
-### Caso de uso: CRUD Actividad
+- CRUD Actividad
 
 El usuario CRUD una actividad para un día de un destino del viaje.  
 El sistema realiza el cambio, lo CRUD y lo devuelve.
