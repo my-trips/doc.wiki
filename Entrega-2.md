@@ -23,22 +23,32 @@ El sistema valida los datos, crea el usuario y lo guarda.
 - Publicar Viaje
 
 El usuario selecciona el viaje a publicar.  
-El sistema realiza el cambio, lo guarda y lo devuelve.
+El sistema realiza la publicación, lo guarda y lo devuelve.
 
 - CRUD Estadia 
 
-El usuario CRUD una estadia para un día de un destino del viaje.  
+El usuario CRUD una estadía para un día de un destino del viaje.  
 El sistema realiza el cambio, lo CRUD y lo devuelve.
 
 - Ver itinerario de un día en Mapa.
 
-El usuario selecciona un dia del viaje, para poder ver el itinerario de ese dia en el mapa.  
-El sistema buscar el itinerario de un dia, , realiza el cambio, lo CRUD y lo devuelve.
+El usuario selecciona un día del viaje, para poder ver el itinerario en el mapa.  
+El sistema buscar el itinerario de ese día y lo devuelve.
 
+- Buscar Nombre de Aeropuerto
+
+El usuario selecciona un transporte entre los destinos del viaje, para poder buscar el aeropuerto de cada .  
+El sistema realiza la búsqueda y lo devuelve.
+
+- Agregar Colaborador
+
+El usuario selecciona un viaje, carga el mail del colaborador, para poder agregarlo.
+  
+El sistema realiza la búsqueda y lo devuelve.
 ### Caso de uso: Copiar Trip
 
-El usuario modifica el detalle del trasporte. El sistema realiza el cambio tanto en el transporte como en los destinos,
- los guarda y lo devuelve.
+El usuario selecciona el viaje que quiere copiar.  
+El sistema realiza la copia tanto de los destinos, como del itinerario, las estadías y las actividades del viaje, la guarda y la devuelve.
 
 ### Caso de uso: Buscar Destino
 
