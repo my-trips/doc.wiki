@@ -58,17 +58,16 @@ El sistema busca la actividad por su nombre:
 2 Si es nuevo el nombre -> Lo crea y lo devuelve.
 
 - Destinos Extra
-El usuario quiere agregar una actividad buscándola por su nombre.  
-El sistema busca la actividad por su nombre:  
-1 Si es conocido el nombre -> Lo devuelve directamente.  
-2 Si es nuevo el nombre -> Lo crea y lo devuelve.
 
-- Mejora Rutas
+El usuario selecciona un viaje para poder ver destinos extras.  
+El sistema busca destinos extras para el viaje y lo devuelve.  
 
-El usuario quiere agregar una actividad buscándola por su nombre.  
-El sistema busca la actividad por su nombre:  
-1 Si es conocido el nombre -> Lo devuelve directamente.  
-2 Si es nuevo el nombre -> Lo crea y lo devuelve.
+
+- Ver información de Destinos de la Ruta
+
+El usuario quiere ver información útil de los destinos de su viaje.  
+El sistema buscar la información de los destinos y la devuelve. 
+
 
 ### Caso de uso: Copiar Trip
 
