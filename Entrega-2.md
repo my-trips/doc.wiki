@@ -22,8 +22,8 @@ El sistema valida los datos, crea el usuario y lo guarda.
 
 - Publicar Viaje
 
-El usuario selecciona el viaje a publicar.  
-El sistema realiza la publicación, lo guarda y lo devuelve.
+El usuario selecciona el viaje que quiere publicar.  
+El sistema realiza el cambio, lo guarda y lo devuelve.
 
 - CRUD Estadia 
 
@@ -32,36 +32,43 @@ El sistema realiza el cambio, lo CRUD y lo devuelve.
 
 - Ver itinerario de un día en Mapa.
 
-El usuario selecciona un día del viaje, para poder ver el itinerario en el mapa.  
+El usuario selecciona un día del viaje, para ver su itinerario en el mapa.  
 El sistema buscar el itinerario de ese día y lo devuelve.
 
 - Buscar Nombre de Aeropuerto
 
-El usuario selecciona un transporte entre 2 destinos del viaje, para poder buscar los nombres de los aeropuertos.  
+El usuario selecciona un transporte entre 2 destinos del viaje, para buscar los nombres de los aeropuertos.  
 El sistema realiza la búsqueda y lo devuelve.
 
 - Agregar Colaborador
 
-El usuario selecciona un viaje y carga el email del colaborador, para poder agregarlo al viaje.  
+El usuario carga el email del colaborador para agregar a su viaje.  
 El sistema realiza la búsqueda por email del colaborador, lo agrega, lo guarda y lo devuelve.
 
 - Como Ir de una Actividad a otra
 
-El usuario selecciona un día del viaje que tiene actividades, para poder ver como ir de una a otra.  
+El usuario selecciona un día del viaje con actividades, para ver como ir de una a otra.  
 El sistema toma las actividades involucradas, realiza la búsqueda de como ir y la devuelve en un mapa.
 
-- Buscar Actividad
+- Buscar por nombre de Actividad
 
-El usuario selecciona un día del viaje, para poder agregar una actividad buscándola por su nombre..  
-El sistema busca la actividad por su nombre, si ya fue buscada, te devuelve la info completa, si es nuevo, te deja seleccionarlo y lo devuelve.
+El usuario quiere agregar una actividad buscándola por su nombre.  
+El sistema busca la actividad por su nombre:  
+1 Si es conocido el nombre -> Lo devuelve directamente.  
+2 Si es nuevo el nombre -> Lo crea y lo devuelve.
 
 - Destinos Extra
-
-Falta
+El usuario quiere agregar una actividad buscándola por su nombre.  
+El sistema busca la actividad por su nombre:  
+1 Si es conocido el nombre -> Lo devuelve directamente.  
+2 Si es nuevo el nombre -> Lo crea y lo devuelve.
 
 - Mejora Rutas
 
-Falta
+El usuario quiere agregar una actividad buscándola por su nombre.  
+El sistema busca la actividad por su nombre:  
+1 Si es conocido el nombre -> Lo devuelve directamente.  
+2 Si es nuevo el nombre -> Lo crea y lo devuelve.
 
 ### Caso de uso: Copiar Trip
 
