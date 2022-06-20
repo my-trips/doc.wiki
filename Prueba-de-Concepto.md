@@ -4,7 +4,7 @@
 ---
 
 # Casos de uso
-![Image text](https://github.com/my-trips/doc/blob/master/images/POC-Diagrama-de-casos-de-uso.png)
+![Image text](https://github.com/my-trips/doc/blob/master/images/POC-Diagrama-de-Casos-de-Uso.png)
 
 ---
 
