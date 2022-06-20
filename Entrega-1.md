@@ -2,7 +2,7 @@
 
 - Registrar Usuario
 - Ingresar Usuario
-- Configurar un Trip.
+- Configurar Trip.
 
 ---
 
