@@ -50,6 +50,19 @@ El sistema realiza la búsqueda por email del colaborador, lo agrega, lo guarda 
 El usuario selecciona un día del viaje que tiene actividades, para poder ver como ir de una a otra.  
 El sistema toma las actividades involucradas, realiza la búsqueda de como ir y la devuelve en un mapa.
 
+- Buscar Actividad
+
+El usuario selecciona un día del viaje, para poder agregar una actividad buscándola por su nombre..  
+El sistema busca la actividad por su nombre, si ya fue buscada, te devuelve la info completa, si es nuevo, te deja seleccionarlo y lo devuelve.
+
+- Destinos Extra
+
+Falta
+
+- Mejora Rutas
+
+Falta
+
 ### Caso de uso: Copiar Trip
 
 El usuario selecciona el viaje que quiere copiar.  
@@ -57,5 +70,5 @@ El sistema realiza la copia tanto de los destinos, como del itinerario, las esta
 
 ### Caso de uso: Buscar Destino
 
-El usuario CRUD una actividad para un día de un destino del viaje.  
-El sistema realiza el cambio, lo CRUD y lo devuelve.
+El usuario puede buscar un destino por su nombre.  
+El sistema realiza la búsqueda y lo devuelve.
