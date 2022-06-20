@@ -1,16 +1,13 @@
 # Funcionalidades
 
 - Registrar Usuario
-- Ingresar Usuario
-- Eliminar Viaje
-- Cambiar Noches
-- Modificar Transporte
-- CRUD Actividad.
-
+- Configurar Trip
+- Copiar Trip
+- Buscar Destino
 ---
 
 # Casos de uso
-![Image text](https://github.com/my-trips/doc/blob/master/images/Entrega-1-Diagrama-de-Casos-de-Uso.png)
+![Image text](https://github.com/my-trips/doc/blob/master/images/Entrega-2-Diagrama-de-Casos-de-Uso.png)
 
 ---
 
@@ -21,12 +18,10 @@
 El usuario carga sus datos para poder registrarse en el sistema.  
 El sistema valida los datos, crea el usuario y lo guarda.
 
-### Caso de uso: Ingresar usuario
+### Caso de uso: Configurar Trip
 
-El usuario carga sus datos para acceder al sistema.  
-El sistema valida los datos y lo devuelve con sus permisos.
+- Borrar Viaje
 
-### Caso de uso: Borrar Viaje
 
 El usuario ingresa selecciona el viaje a eliminar.  
 El sistema valida que se pueda borrar el viaje, lo borra y le devuelve al usuario sus viajes sin ese viaje.
