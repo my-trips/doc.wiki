@@ -31,12 +31,12 @@ El sistema valida que se pueda borrar el viaje, lo borra y le devuelve al usuari
 El usuario cambia la cantidad de noches de un destino.  
 El sistema realiza el cambio, lo guarda y lo devuelve.
 
-### Caso de uso: Modificar Transporte
+### Caso de uso: Copiar Trip
 
 El usuario modifica el detalle del trasporte. El sistema realiza el cambio tanto en el transporte como en los destinos,
  los guarda y lo devuelve.
 
-### Caso de uso: CRUD Actividad
+### Caso de uso: Buscar Destino
 
 El usuario CRUD una actividad para un día de un destino del viaje.  
 El sistema realiza el cambio, lo CRUD y lo devuelve.
