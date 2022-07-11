@@ -48,20 +48,21 @@ El sistema muestra los viajes que tiene creado el usuario.
 
 * Mostrar detalle de todo el viaje.
 
-El usuario quiere ver sus viajes.  
-El sistema muestra los viajes que tiene creado el usuario.
+El usuario quiere ver el detalle de un viaje. 
+El sistema devuelve todo el detalle del viaje.
 
+* Ver viajes offline (se guarda en el dispositivo)
 
-* Ver viajes offline (se persiste en el dispositivo)
-
-El usuario quiere ver sus viajes.  
-El sistema muestra los viajes que tiene creado el usuario.
+El usuario quiere ver un viaje sin acceso a internet. 
+El sistema muestra los viajes que tiene guardados.
 
 * Marcar una actividad como hecha (funciona también offline)
 
-El usuario quiere ver sus viajes.  
-El sistema muestra los viajes que tiene creado el usuario.
+El usuario quiere marcar las actividades que realiza en cada dia. 
+El sistema l
 
 * Servicio en background que sincroniza las modificaciones cuando tiene conexión.
 
+El usuario quiere ver sus viajes.  
+El sistema muestra los viajes que tiene creado el usuario.
 
