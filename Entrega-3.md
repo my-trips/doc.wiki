@@ -1,9 +1,11 @@
 # Funcionalidades
 
 - Registrar Usuario
-- Configurar Trip
-- Copiar Trip
+- Configurar Viaje
+- Copiar Viaje
 - Buscar Destino
+- Modificar datos del Usuario
+
 ---
 
 # Casos de uso
