@@ -1,7 +1,7 @@
 # Funcionalidades
 
 - Registrar Usuario
-- Configurar Trip.
+- Configurar Viaje.
 
 ---
 
