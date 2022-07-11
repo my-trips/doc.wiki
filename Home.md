@@ -14,5 +14,5 @@ Plataforma que permite planificar tus viajes de una manera fácil, personalizada
 > 3. [Prueba de concepto](https://github.com/my-trips/doc/wiki/Prueba-de-Concepto)
 > 4. [Entrega 1](https://github.com/my-trips/doc/wiki/Entrega-1)
 > 5. [Entrega 2](https://github.com/my-trips/doc/wiki/Entrega-2)
-> 6. [Entrega 3]
+> 6. [Entrega 3](https://github.com/my-trips/doc/wiki/Entrega-3)
 > 7. [Entrega 4]
