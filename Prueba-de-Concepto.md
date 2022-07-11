@@ -1,6 +1,6 @@
 # Funcionalidades
 
-- Configurar un trip.
+- Configurar un Viaje.
 ---
 
 # Casos de uso
