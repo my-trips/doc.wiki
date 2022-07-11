@@ -1,6 +1,6 @@
 # Funcionalidades
 
-- Configurar un Viaje.
+- Configurar Viaje.
 ---
 
 # Casos de uso
