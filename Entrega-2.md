@@ -1,8 +1,8 @@
 # Funcionalidades
 
 - Registrar Usuario
-- Configurar Trip
-- Copiar Trip
+- Configurar Viaje
+- Copiar Viaje
 - Buscar Destino
 ---
 
@@ -18,7 +18,7 @@
 El usuario carga sus datos para poder registrarse en el sistema.  
 El sistema valida los datos, crea el usuario y lo guarda.
 
-### Caso de uso: Copiar Trip
+### Caso de uso: Copiar Viaje
 
 El usuario selecciona el viaje que quiere copiar.  
 El sistema realiza la copia tanto de los destinos, como del itinerario, las estadías y las actividades del viaje, la guarda y la devuelve.
@@ -28,17 +28,17 @@ El sistema realiza la copia tanto de los destinos, como del itinerario, las esta
 El usuario puede buscar un destino por su nombre.  
 El sistema realiza la búsqueda y lo devuelve.
 
-### Caso de uso: Configurar Trip
+### Caso de uso: Configurar Viaje
 
 - Publicar Viaje
 
 El usuario selecciona el viaje que quiere publicar.  
 El sistema realiza el cambio, lo guarda y lo devuelve.
 
-- CRUD Estadia 
+- Crear/Ver/Actualizar/Borrar Estadia 
 
-El usuario CRUD una estadía para un día de un destino del viaje.  
-El sistema realiza el cambio, lo CRUD y lo devuelve.
+El usuario Crear/Ver/Actualizar/Borrar una estadía para un día de un destino del viaje.  
+El sistema realiza el cambio, lo Crear/Ver/Actualizar/Borrar y lo devuelve.
 
 - Ver itinerario de un día en Mapa.
 
