@@ -34,7 +34,7 @@ El sistema realiza el cambio, lo guarda y lo devuelve.
 El usuario modifica el detalle del trasporte.  
 El sistema realiza el cambio tanto en el transporte como en los destinos,los guarda y lo devuelve.
 
-- CRUD Actividad
+- Crear/Ver/Actualizar/Borrar Actividad
 
-El usuario CRUD una actividad para un día de un destino del viaje.  
-El sistema realiza el cambio, lo CRUD y lo devuelve.
+El usuario Crear/Ver/Actualizar/Borrar una actividad para un día de un destino del viaje.  
+El sistema realiza el cambio, lo Crear/Ver/Actualizar/Borrar y lo devuelve.
