@@ -1,13 +1,39 @@
-Web:
+# Funcionalidades
 
-* Perfil del usuario (modificar datos personales y la contraseña)
-* Vista del itinerario en forma de Calendario
-* Permitir crear el viaje con fechas determinadas en cada destino
+- Registrar Usuario
+- Configurar Trip
+- Copiar Trip
+- Buscar Destino
+---
+
+# Casos de uso
+
+---
+
+### Caso de uso: Modificar datos del usuario
+
+El usuario puede editar sus datos personales
+El sistema valida y actualiza los datos.
+
+### Caso de uso: Configurar Trip
+
+- Vista del itinerario en forma de Calendario
+
+- Permitir configurar las fechas de los destinos antes de crear el viaje
+
 
 App mobile (Android y IOS):
 
-* Login
-* Listar viajes
+### Caso de uso: Login
+
+El usuario carga sus datos para poder ingresar en el sistema.  
+
+### Caso de uso: Listar viajes
+
+El sistema muestra los viajes que tiene creado el usuario.
+
+
+??? ??? ??? Donde meter esto ??? ??? ??? 
 * Mostrar detalle de todo el viaje
 * Ver viajes offline (se persiste en el dispositivo)
 * Marcar una actividad como hecha (funciona también offline)
