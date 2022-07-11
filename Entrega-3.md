@@ -36,12 +36,12 @@ El sistema crea el viaje con los datos que ingreso el usuario, lo guarda y lo de
 
 ### Caso de uso: Login
 
-El usuario carga sus datos para poder ingresar en el sistema. 
+El usuario carga sus datos para poder ingresar en el sistema.  
 El sistema valida los datos y permite que ingrese.
 
 ### Caso de uso: Listar Viajes
 
-El usuario quiere ver sus viajes. 
+El usuario quiere ver sus viajes.  
 El sistema muestra los viajes que tiene creado el usuario.
 
 ### Caso de uso: Configurar Viaje
