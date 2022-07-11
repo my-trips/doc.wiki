@@ -5,6 +5,13 @@
 - Copiar Viaje
 - Buscar Destino
 - Modificar Usuario
+
+## App Mobile
+
+- Login
+- Listar Viajes
+- Configurar Viaje
+
 ---
 
 # Casos de uso
