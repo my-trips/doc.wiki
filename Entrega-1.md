@@ -17,7 +17,7 @@
 El usuario carga sus datos para poder registrarse en el sistema.  
 El sistema valida los datos, crea el usuario y lo guarda.
 
-### Caso de uso: Configurar Trip
+### Caso de uso: Configurar Viaje
 
 - Borrar Viaje
 
