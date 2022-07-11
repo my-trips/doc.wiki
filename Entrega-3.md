@@ -18,13 +18,19 @@ El sistema valida y actualiza los datos.
 
 ### Caso de uso: Configurar Viaje
 
- Ver el viaje en el calendario
+* Ver el viaje en el calendario
 
 El usuario quiere ver el viaje en el calendario.
 El sistema organiza la información y la devuelve en el calendario.
 
-Crear el viaje configurando las fechas y los destinos
+* Crear viaje configurando fechas y destinos
+El usuario ingresa los destinos y las fechas para poder crear un viaje.
+El sistema guarda los datos y devuelve el viaje pa
+
 - Permitir configurar las fechas de los destinos antes de crear el viaje
+
+El usuario quiere ver el viaje en el calendario.
+El sistema organiza la información y la devuelve en el calendario.
 
 
 ### App mobile (Android y IOS):
@@ -32,7 +38,7 @@ Crear el viaje configurando las fechas y los destinos
 ### Caso de uso: Login
 
 El usuario carga sus datos para poder ingresar en el sistema.
-  
+El sistema valida los datos y permite que ingrese.
 
 ### Caso de uso: Listar viajes
 
