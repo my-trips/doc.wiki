@@ -59,9 +59,9 @@ El sistema muestra los viajes que tiene guardados.
 * Marcar una actividad como hecha (funciona también offline)
 
 El usuario quiere marcar las actividades que realiza en cada dia. 
-El sistema l
+El sistema realiza el cambio, lo guarda y lo devuelve.
 
-* Servicio en background que sincroniza las modificaciones cuando tiene conexión.
+* Servicio en background que sincroniza las modificaciones cuando tiene conexion internet.
 
 El usuario quiere ver sus viajes.  
 El sistema muestra los viajes que tiene creado el usuario.
