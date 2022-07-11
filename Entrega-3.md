@@ -24,14 +24,8 @@ El usuario quiere ver el viaje en el calendario.
 El sistema organiza la información y la devuelve en el calendario.
 
 * Crear viaje configurando fechas y destinos
-El usuario ingresa los destinos y las fechas para poder crear un viaje.
-El sistema guarda los datos y devuelve el viaje pa
-
-- Permitir configurar las fechas de los destinos antes de crear el viaje
-
-El usuario quiere ver el viaje en el calendario.
-El sistema organiza la información y la devuelve en el calendario.
-
+El usuario ingresa los destinos y las fechas de entrada y salida de cada destino para poder crear un viaje.
+El sistema crea el viaje con los datos que ingreso el usuario, lo guarda y lo devuelve.
 
 ### App mobile (Android y IOS):
 
@@ -40,12 +34,19 @@ El sistema organiza la información y la devuelve en el calendario.
 El usuario carga sus datos para poder ingresar en el sistema.
 El sistema valida los datos y permite que ingrese.
 
-### Caso de uso: Listar viajes
+### Caso de uso: Listar Viajes
 
+El usuario quiere ver sus viajes.
 El sistema muestra los viajes que tiene creado el usuario.
 
+### Caso de uso: Configurar Viaje
 
-* Mostrar detalle de todo el viaje
+* Mostrar detalle de todo el viaje.
+
 * Ver viajes offline (se persiste en el dispositivo)
+
 * Marcar una actividad como hecha (funciona también offline)
-* Servicio en background que sincroniza las modificaciones cuando tiene conexión
+
+* Servicio en background que sincroniza las modificaciones cuando tiene conexión.
+
+
