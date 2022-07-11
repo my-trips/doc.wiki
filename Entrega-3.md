@@ -17,19 +17,19 @@
 
 ### Caso de uso: Modificar Usuario
 
-El usuario quiere editar sus datos personales. 
+El usuario quiere editar sus datos personales.  
 El sistema valida y actualiza los datos.
 
 ### Caso de uso: Configurar Viaje
 
 * Ver el viaje en el calendario
 
-El usuario quiere ver el viaje en el calendario. 
+El usuario quiere ver el viaje en el calendario.  
 El sistema organiza la información y la devuelve en el calendario.
 
 * Crear viaje configurando fechas y destinos
 
-El usuario ingresa los destinos y las fechas de entrada y salida de cada destino para poder crear un viaje. 
+El usuario ingresa los destinos y las fechas de entrada y salida de cada destino para poder crear un viaje.  
 El sistema crea el viaje con los datos que ingreso el usuario, lo guarda y lo devuelve.
 
 ### App mobile (Android y IOS):
