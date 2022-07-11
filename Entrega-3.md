@@ -45,6 +45,8 @@ El sistema muestra los viajes que tiene creado el usuario.
 
 * Ver viajes offline (se persiste en el dispositivo)
 
+# Modificar Actividad
+
 * Marcar una actividad como hecha (funciona también offline)
 
 * Servicio en background que sincroniza las modificaciones cuando tiene conexión.
