@@ -13,10 +13,7 @@
 - Configurar Viaje
 
 ---
-
 # Casos de uso
-
----
 
 ### Caso de uso: Modificar Usuario
 
