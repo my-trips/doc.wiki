@@ -39,18 +39,28 @@ El sistema crea el viaje con los datos que ingreso el usuario, lo guarda y lo de
 El usuario carga sus datos para poder ingresar en el sistema.  
 El sistema valida los datos y permite que ingrese.
 
-### Caso de uso: Listar Viajes
+### Caso de uso: Configurar Viaje
+
+* Listar viajes.
 
 El usuario quiere ver sus viajes.  
 El sistema muestra los viajes que tiene creado el usuario.
 
-### Caso de uso: Configurar Viaje
-
 * Mostrar detalle de todo el viaje.
+
+El usuario quiere ver sus viajes.  
+El sistema muestra los viajes que tiene creado el usuario.
+
 
 * Ver viajes offline (se persiste en el dispositivo)
 
+El usuario quiere ver sus viajes.  
+El sistema muestra los viajes que tiene creado el usuario.
+
 * Marcar una actividad como hecha (funciona también offline)
+
+El usuario quiere ver sus viajes.  
+El sistema muestra los viajes que tiene creado el usuario.
 
 * Servicio en background que sincroniza las modificaciones cuando tiene conexión.
 
