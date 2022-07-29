@@ -1,17 +1,9 @@
-# Funcionalidades
--
-## App Mobile
-- 
----
-# Diagrama de Casos de uso
+# Enfoque
+- En esta entrega nos estuvimos enfocando en: 
+* Los test de Front.
+* Los test de carga. 
 
-![Image text](https://github.com/my-trips/doc/blob/master/images/)
+# Test de Front
 
----
-# Casos de uso
 
-### Caso de uso:
-
-### App mobile (Android y IOS):
-
-### Caso de uso: 
+# Test de Carga
