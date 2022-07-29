@@ -10,7 +10,6 @@
 
 - Login
 - Listar Viajes
-- Configurar Viaje
 
 ---
 # Diagrama de Casos de uso
@@ -45,9 +44,7 @@ El sistema crea el viaje con los datos que ingreso el usuario, lo guarda y lo de
 El usuario carga sus datos para poder ingresar en el sistema.  
 El sistema valida los datos y permite que ingrese.
 
-### Caso de uso: Configurar Viaje
-
-* Listar viajes.
+### Caso de uso: Listar viajes.
 
 El usuario quiere ver sus viajes.  
 El sistema muestra los viajes que tiene creado el usuario.
